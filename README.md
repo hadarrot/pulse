@@ -14,19 +14,17 @@ A tiny gadget that keeps you showing as active in your chat apps. It clips onto 
 
 ## 1. Print
 
-Print every file in [`stl/`](stl). They're already turned the right way, so no supports are needed.
+Download these 3 files and print each one. They're ready to go: no supports, no setup.
 
-| File | Colour / material |
+| File | Filament |
 |---|---|
-| `pulse_cover`, `pulse_base`, `pulse_clip_thin`, `pulse_clip_thick` | Dark grey PETG |
-| `pulse_dial` | Silver or light grey PETG |
-| `pulse_accent_strip_x2` (print 2) | Blue PETG |
-| `pulse_tip_TPU` | Blue TPU |
-| `pulse_cam` (100% infill), `pulse_plunger_short/mid/long` | Any PETG |
+| [1_grey_PETG.stl](https://github.com/hadarrot/pulse/raw/main/print/1_grey_PETG.stl) | Dark grey PETG |
+| [2_blue_PETG.stl](https://github.com/hadarrot/pulse/raw/main/print/2_blue_PETG.stl) | Blue PETG |
+| [3_soft_TPU.stl](https://github.com/hadarrot/pulse/raw/main/print/3_soft_TPU.stl) | TPU (any colour) |
 
-Settings: 0.4 mm nozzle, 0.2 mm layers, 3 walls, 20% infill. About 50 g and 3 to 4 hours.
+Settings: 0.2 mm layers, 3 walls, 20% infill. About 50 g and 3 to 4 hours in total.
 
-Both clips are included: thin fits laptops like a MacBook Air, thick fits laptops like a MacBook Pro. Use whichever fits.
+The grey file includes two clip sizes (thin and thick) and three plunger lengths. That's on purpose: the one that fits best gets used.
 
 ![Parts](images/parts.png)
 
@@ -53,7 +51,7 @@ Both clips are included: thin fits laptops like a MacBook Air, thick fits laptop
 
 ## 4. Assemble
 
-1. Glue the clip under the base, centered, with its back end flush with the back of the base.
+1. Pick the clip that fits your keyboard (thin for laptops like a MacBook Air, thick for laptops like a MacBook Pro). Glue it under the base, centered, with its back end flush with the back of the base.
 2. Glue the AA holder into its cradle. Drop the plunger into its tube from above, then push the soft tip on from below.
 3. Press the cam onto the motor shaft and push the motor up into the clamp inside the lid. Glue the stop switch into its pocket so it clicks when the cam's bump points up. Bend its lever a little if needed.
 4. Put the dial switch through the lid and tighten its nut. Turn it to off and press the dial on, pointing at the first mark. Glue the blue strips into the side grooves.
