@@ -1,0 +1,64 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"></head><body>
+<svg width="1780" height="760" viewBox="0 0 1780 760" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5A5F68"/><stop offset="0.5" stop-color="#3B3F46"/><stop offset="1" stop-color="#2A2D33"/></linearGradient>
+ <linearGradient id="gt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7C828C"/><stop offset="1" stop-color="#5E636C"/></linearGradient>
+ <linearGradient id="km" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8E949C"/><stop offset="0.5" stop-color="#E3E6EA"/><stop offset="1" stop-color="#7D838B"/></linearGradient>
+ <pattern id="knurl" width="8" height="10" patternUnits="userSpaceOnUse"><rect width="8" height="10" fill="url(#km)"/><line x1="0" y1="0" x2="0" y2="10" stroke="#6E747C" stroke-width="2"/></pattern>
+ <filter id="glow" x="-50%" y="-300%" width="200%" height="700%"><feGaussianBlur stdDeviation="5"/></filter>
+ <linearGradient id="a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E7E9ED"/><stop offset="1" stop-color="#C3C7CE"/></linearGradient>
+</defs>
+<rect width="1780" height="760" fill="#fff"/>
+<text x="40" y="60" font-size="38" font-weight="800" fill="#2B2350">Pulse</text>
+<text x="40" y="98" font-size="20" fill="#6B6488">Clips onto the side of your keyboard and taps a key every 1, 2, 3, 5 or 10 minutes. One AA battery.</text>
+
+<!-- FRONT VIEW, 6 px per mm. Keyboard side at x=900, key surface at y=525 -->
+<text x="40" y="160" font-size="17" font-weight="700" fill="#8A82A8" letter-spacing="1">FRONT VIEW</text>
+<rect x="20" y="600" width="1120" height="8" fill="#D9D4C7"/>
+<rect x="60" y="525" width="840" height="63" rx="8" fill="url(#a)" stroke="#A9AEB6"/>
+<rect x="120" y="588" width="40" height="12" rx="3" fill="#555"/><rect x="560" y="588" width="40" height="12" rx="3" fill="#555"/>
+<g fill="#2E2E33"><rect x="90" y="519" width="90" height="8" rx="2"/><rect x="190" y="519" width="90" height="8" rx="2"/><rect x="290" y="519" width="210" height="8" rx="2"/><rect x="510" y="519" width="240" height="8" rx="2"/></g>
+<text x="200" y="565" font-size="16" fill="#5B6270">keyboard</text>
+<!-- clip -->
+<path d="M852 507 L1044 507 L1044 525 L920 525 L920 600 L768 600 L768 594 L902 594 L902 525 L852 525 Z" fill="#2A2D33"/>
+<!-- body 68 x 49 mm, 4 mm chamfers -->
+<path d="M636 507 L636 237 L660 213 L1020 213 L1044 237 L1044 507 Z" fill="url(#gb)" stroke="#1E2024" stroke-width="2"/>
+<path d="M660 213 L1020 213 L1044 237 L636 237 Z" fill="url(#gt)"/>
+<line x1="636" y1="495" x2="1044" y2="495" stroke="#1E2024" stroke-width="1.5"/>
+<!-- accent strip -->
+<rect x="756" y="411" width="228" height="12" rx="3" fill="#3D8BFF" filter="url(#glow)" opacity="0.7"/>
+<rect x="756" y="411" width="228" height="12" rx="3" fill="#6FB0FF"/>
+<!-- knurled dial -->
+<rect x="888" y="141" width="120" height="72" rx="8" fill="url(#knurl)" stroke="#5B6168" stroke-width="2"/>
+<ellipse cx="948" cy="143" rx="60" ry="8" fill="#D6DADF" stroke="#8E949C"/>
+<rect x="944" y="135" width="8" height="12" rx="2" fill="#3D8BFF"/>
+<!-- blue soft tip, 14 mm from the nose -->
+<rect x="708" y="507" width="24" height="12" fill="#C9CDD3"/>
+<rect x="702" y="513" width="36" height="9" rx="4" fill="#3D8BFF"/>
+<g font-size="16" fill="#2B2350">
+ <line x1="720" y1="530" x2="660" y2="690" stroke="#2B2350"/><text x="560" y="710">soft tip taps a key</text>
+ <line x1="910" y1="580" x2="960" y2="690" stroke="#2B2350"/><text x="900" y="710">"bite": slides under the keyboard,</text><text x="900" y="730">its weight holds Pulse in place</text>
+ <line x1="888" y1="175" x2="840" y2="160" stroke="#2B2350"/><text x="834" y="158" text-anchor="end">knurled dial (0 = off)</text>
+</g>
+
+<!-- TOP VIEW, 3 px per mm -->
+<text x="1200" y="160" font-size="17" font-weight="700" fill="#8A82A8" letter-spacing="1">TOP VIEW</text>
+<rect x="1200" y="190" width="440" height="470" fill="url(#a)"/>
+<path d="M1200 190 L1640 190 L1640 660 L1200 660" fill="none" stroke="#A9AEB6"/>
+<g fill="#2E2E33">
+ <rect x="1210" y="364" width="48" height="48" rx="5"/><rect x="1264" y="364" width="48" height="48" rx="5"/><rect x="1318" y="364" width="48" height="48" rx="5"/><rect x="1372" y="364" width="48" height="48" rx="5"/><rect x="1426" y="364" width="139" height="48" rx="5"/>
+ <rect x="1210" y="416" width="48" height="48" rx="5"/><rect x="1264" y="416" width="48" height="48" rx="5"/><rect x="1318" y="416" width="48" height="48" rx="5"/><rect x="1372" y="416" width="48" height="48" rx="5"/><rect x="1426" y="416" width="139" height="48" rx="5"/>
+ <rect x="1210" y="468" width="48" height="48" rx="5"/><rect x="1264" y="468" width="48" height="48" rx="5"/><rect x="1318" y="468" width="48" height="48" rx="5"/><rect x="1372" y="468" width="48" height="48" rx="5"/>
+ <rect x="1210" y="520" width="80" height="48" rx="5"/><rect x="1296" y="520" width="80" height="48" rx="5"/><rect x="1382" y="544" width="56" height="24" rx="4"/><rect x="1444" y="520" width="56" height="22" rx="4"/><rect x="1444" y="546" width="56" height="22" rx="4"/><rect x="1506" y="544" width="56" height="24" rx="4"/>
+</g>
+<rect x="1426" y="468" width="139" height="48" rx="5" fill="#3D8BFF"/>
+<text x="1480" y="497" font-size="14" fill="#fff" text-anchor="middle">⇧ shift</text>
+<g opacity="0.96">
+ <path d="M1520 404 L1700 404 L1712 416 L1712 518 L1700 530 L1520 530 L1508 518 L1508 416 Z" fill="url(#gt)" stroke="#1E2024" stroke-width="2"/>
+ <circle cx="1664" cy="452" r="30" fill="url(#km)" stroke="#5B6168" stroke-width="3"/>
+ <circle cx="1664" cy="452" r="24" fill="none" stroke="#9AA0A8" stroke-width="2" stroke-dasharray="3 3"/>
+ <rect x="1556" y="402" width="114" height="4" rx="2" fill="#6FB0FF"/><rect x="1556" y="528" width="114" height="4" rx="2" fill="#6FB0FF"/>
+</g>
+<circle cx="1550" cy="492" r="9" fill="#3D8BFF" stroke="#fff" stroke-width="2"/>
+<text x="1420" y="700" font-size="16" fill="#6B6488" text-anchor="middle">Clipped on the right side, tapping Shift. The blue dot is where it taps.</text>
+</svg></body></html>

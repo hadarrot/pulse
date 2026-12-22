@@ -1,0 +1,60 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"></head><body>
+<svg width="1600" height="800" viewBox="0 0 1600 800" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="km" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8E949C"/><stop offset="0.5" stop-color="#E3E6EA"/><stop offset="1" stop-color="#7D838B"/></linearGradient>
+ <pattern id="knurl" width="8" height="10" patternUnits="userSpaceOnUse"><rect width="8" height="10" fill="url(#km)"/><line x1="0" y1="0" x2="0" y2="10" stroke="#6E747C" stroke-width="2"/></pattern>
+ <linearGradient id="a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E7E9ED"/><stop offset="1" stop-color="#C3C7CE"/></linearGradient>
+</defs>
+<rect width="1600" height="800" fill="#fff"/>
+<text x="40" y="60" font-size="34" font-weight="800" fill="#2B2350">What's inside</text>
+<text x="40" y="94" font-size="19" fill="#6B6488">A timer chip starts the motor. The cam turns once and pushes the soft tip down onto the key. No code.</text>
+<!-- keyboard + desk -->
+<rect x="200" y="740" width="1000" height="8" fill="#D9D4C7"/>
+<rect x="240" y="640" width="668" height="88" rx="8" fill="url(#a)" stroke="#A9AEB6"/>
+<rect x="560" y="634" width="200" height="8" rx="2" fill="#2E2E33"/>
+<text x="300" y="690" font-size="16" fill="#5B6270">keyboard</text>
+<!-- clip -->
+<path d="M844 616 L1100 616 L1100 640 L935 640 L935 740 L732 740 L732 732 L911 732 L911 640 L844 640 Z" fill="#2A2D33"/>
+<!-- shell (cutaway), 4 mm chamfers -->
+<path d="M556 616 L556 256 L588 224 L1068 224 L1100 256 L1100 616 Z" fill="#EEF0F3" stroke="#3B3F46" stroke-width="5"/>
+<!-- dial + rotary switch -->
+<rect x="892" y="128" width="160" height="96" rx="10" fill="url(#knurl)" stroke="#5B6168" stroke-width="2"/>
+<rect x="906" y="240" width="132" height="128" rx="10" fill="#4A4A55"/>
+<!-- stop switch -->
+<rect x="617" y="272" width="102" height="52" rx="4" fill="#1F6FB2"/>
+<path d="M640 324 L690 340" stroke="#1F6FB2" stroke-width="5" stroke-linecap="round"/>
+<!-- motor + shaft + cam (bump up = home) -->
+<rect x="716" y="368" width="192" height="80" rx="12" fill="#B8BCC4" stroke="#70757E" stroke-width="2"/>
+<rect x="716" y="368" width="72" height="80" fill="#D7A33C" opacity="0.6"/>
+<rect x="668" y="404" width="48" height="8" fill="#70757E"/>
+<path d="M668 332 A20 20 0 0 1 688 352 L724 408 A56 56 0 1 1 612 408 L648 352 A20 20 0 0 1 668 332 Z" fill="#F4A259" stroke="#B66A1E" stroke-width="3"/>
+<circle cx="668" cy="408" r="8" fill="#2B2350"/>
+<!-- boards on top of the battery -->
+<rect x="732" y="456" width="176" height="16" fill="#2F8F5B"/>
+<!-- tube, plunger, tip -->
+<rect x="620" y="512" width="96" height="104" fill="#DADDE3" stroke="#3B3F46" stroke-width="2"/>
+<rect x="644" y="488" width="48" height="136" fill="#F7F6F0" stroke="#7B776B" stroke-width="2"/>
+<rect x="632" y="468" width="72" height="20" rx="4" fill="#F7F6F0" stroke="#7B776B" stroke-width="2"/>
+<rect x="636" y="584" width="64" height="56" rx="12" fill="#3D8BFF" stroke="#1F5FC0" stroke-width="2"/>
+<!-- battery -->
+<rect x="740" y="484" width="330" height="116" rx="22" fill="#3C3F47"/>
+<rect x="1070" y="526" width="12" height="30" rx="3" fill="#8C9099"/>
+<text x="905" y="551" font-size="22" font-weight="700" fill="#fff" text-anchor="middle">AA 1.5 V</text>
+<!-- callouts -->
+<g font-size="18" fill="#2B2350" font-weight="700">
+ <g stroke="#2B2350" stroke-width="1.5" fill="none">
+  <path d="M1052 176 L1200 176"/><path d="M908 464 L1200 470"/><path d="M860 400 L1200 390"/>
+  <path d="M640 290 L440 290"/><path d="M614 420 L440 400"/><path d="M670 540 L440 520"/><path d="M1000 560 L1200 560"/><path d="M935 690 L1200 650"/>
+ </g>
+ <g fill="#5E4DB0"><circle cx="1214" cy="176" r="14"/><circle cx="1214" cy="470" r="14"/><circle cx="1214" cy="390" r="14"/><circle cx="426" cy="290" r="14"/><circle cx="426" cy="400" r="14"/><circle cx="426" cy="520" r="14"/><circle cx="1214" cy="560" r="14"/><circle cx="1214" cy="650" r="14"/></g>
+ <g fill="#fff" font-size="15" text-anchor="middle"><text x="1214" y="181">1</text><text x="1214" y="475">2</text><text x="1214" y="395">3</text><text x="426" y="295">5</text><text x="426" y="405">4</text><text x="426" y="525">6</text><text x="1214" y="565">7</text><text x="1214" y="655">8</text></g>
+ <text x="1238" y="182">Knurled dial <tspan font-weight="400" fill="#6B6488">0 = off, else minutes</tspan></text>
+ <text x="1238" y="476">Timer + AA booster <tspan font-weight="400" fill="#6B6488">small boards</tspan></text>
+ <text x="1238" y="396">Tiny motor</text>
+ <text x="404" y="296" text-anchor="end">Stop switch</text>
+ <text x="404" y="406" text-anchor="end">Cam <tspan font-weight="400" fill="#6B6488">1 turn = 1 tap</tspan></text>
+ <text x="404" y="526" text-anchor="end">Plunger + soft tip</text>
+ <text x="1238" y="566">One AA battery</text>
+ <text x="1238" y="656">Clip ("bite")</text>
+</g>
+</svg></body></html>
